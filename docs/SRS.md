@@ -59,7 +59,7 @@ Pengguna umum (mahasiswa, dosen, atau siapa pun yang tertarik dengan demonstrasi
 | Performa | Load dataset dan pelatihan model di-cache (`st.cache_data`/`st.cache_resource`), sehingga hanya dijalankan sekali per proses server — interaksi pengguna berikutnya (menggeser slider) tidak lagi memicu pelatihan ulang, hanya menjalankan ulang langkah input & prediksi. |
 | Usability | Antarmuka harus tetap sederhana dan dapat digunakan tanpa panduan khusus, memanfaatkan komponen bawaan Streamlit (slider, tabel, chart). |
 | Portabilitas | Aplikasi harus dapat dijalankan di lingkungan mana pun yang memiliki Python dan dependency pada `requirements.txt` terinstall, tanpa konfigurasi tambahan (database, environment variable, dsb.). |
-| Kompatibilitas | Aplikasi harus kompatibel dengan versi package yang tertera di `requirements.txt` (Streamlit 1.32.0, scikit-learn 1.2.2, Pillow 9.5.0, pandas 2.3.3). |
+| Kompatibilitas | Aplikasi harus kompatibel dengan versi package yang tertera di `requirements.txt` (Streamlit 1.32.0, scikit-learn 1.2.2, Pillow 9.5.0, pandas 2.3.3, pyarrow 21.0.0). |
 | Keamanan & Privasi Data | Tidak ada kebutuhan khusus karena aplikasi tidak menyimpan data pengguna secara permanen — seluruh input hanya berada di memori sesi browser. |
 
 ## 5. Kebutuhan Data

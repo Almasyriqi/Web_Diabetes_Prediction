@@ -80,13 +80,13 @@ Poin-poin berikut sebelumnya tercatat sebagai gap teknis dan **sudah diperbaiki*
 2. ~~Model tidak diberi `random_state`~~ — `RandomForestClassifier` kini memakai `random_state=0`, sehingga akurasi konsisten antar reload.
 3. ~~Model dilatih ulang dari nol pada setiap interaksi pengguna~~ — load dataset dan training model kini di-cache masing-masing dengan `st.cache_data` dan `st.cache_resource` (mensyaratkan `streamlit>=1.18`, di-pin ke `1.32.0`), sehingga hanya dijalankan sekali per proses server.
 4. ~~Hasil prediksi ditampilkan dalam bentuk mentah (`0`/`1`)~~ — kini ditampilkan sebagai label ramah pengguna ("Terindikasi Diabetes" / "Tidak Terindikasi Diabetes") disertai skor probabilitas dari `predict_proba`.
+5. ~~Tidak ada file `LICENSE` pada repository~~ — lisensi MIT sudah ditambahkan di [`LICENSE`](../LICENSE).
 
 ### 6.2 Masih Berlaku
 
 Bagian ini mencatat gap teknis yang **masih ada** pada kondisi kode saat ini, sebagai referensi untuk pengembangan lanjutan:
 
 1. **Model tidak dipersist ke file di disk** (mis. `.pkl`/`.joblib`). `st.cache_resource` hanya menyimpan model di memori selama proses server Streamlit berjalan — begitu server di-restart, model dilatih ulang sekali dari awal.
-2. **Tidak ada file `LICENSE`** pada repository.
-3. **Tidak ada automated test maupun CI/CD** untuk memvalidasi perubahan kode.
+2. **Tidak ada automated test maupun CI/CD** untuk memvalidasi perubahan kode.
 
 Rekomendasi perbaikan untuk poin-poin di atas dijelaskan lebih lanjut pada penutup [`Readme.md`](../Readme.md).
